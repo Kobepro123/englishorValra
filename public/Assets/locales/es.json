@@ -178,147 +178,6 @@
         "light": "Claro",
         "dark": "Oscuro"
     },
-        "customThemeEditor": {
-        "background": {
-            "title": "Costumizar Configuracion de Imagen",
-            "source": "Fuente de la Imagen",
-            "opacity": "Opacidad de la Imagen",
-            "customSize": "Escala Personalizada",
-            "blur": "Difuminacion",
-            "overrideTopbarSidebar": "Modo Transparente",
-            "size": {
-                "label": "Escala del Fondo",
-                "cover": "Cubierta",
-                "contain": "Contener",
-                "auto": "Auto",
-                "custom": "Personalizado"
-            },
-            "position": {
-                "label": "Posicion del Fondo",
-                "center": "Centro",
-                "top": "Superior",
-                "bottom": "Inferior",
-                "left": "Izquierda",
-                "right": "Derecha",
-                "topleft": "Superior Izquierda",
-                "topright": "Superior Derecha",
-                "bottomleft": "Inferior Izquierda",
-                "bottomright": "Inferior Derecha"
-            },
-            "overlay": {
-                "color": "Color de la Overlay",
-                "opacity": "Opacidad de la Overlay"
-            },
-            "errors": {
-                "invalidUrl": "Añade una URL https de imagen valida."
-            }
-        },
-        "variables": {
-            "intro": "Selecciona un tema de Roblox arriba para utilizarlo como esta, o selecciona qualquier color abajo para modificar-lo. Cambios se aplican en vivo.",
-            "presetNone": "Ninguno",
-            "opacity": "Opacidad",
-            "reset": "Resetear",
-            "resetAll": "Resetear Colores",
-            "saved": {
-                "title": "Mis Temas",
-                "noTheme": "No theme",
-                "unsaved": "Tema No Guardado",
-                "editingLabel": "{{name}} (editando)",
-                "statusNone": "No hay tema seleccionado, Roblox aparece de manera normal.",
-                "statusUnsaved": "Estas utilizando colores que no estan guardados como un tema aun.",
-                "statusEditing": "Editando {{name}}. Guarda para mantener tu informacion.",
-                "statusEquipped": "{{name}} esta seleccionado.",
-                "namePlaceholder": "Nombre del tema",
-                "save": "Guardar",
-                "delete": "Borrar",
-                "export": "Exportar",
-                "import": "Importar",
-                "defaultName": "Mi Tema",
-                "importedName": "Tema Importado",
-                "saved": "Tema guardado!",
-                "updated": "Tema actualizado!",
-                "deleted": "Tema borrado.",
-                "imported": "Tema importado!",
-                "nameRequired": "Añade un nombre a tu tema primero.",
-                "limitReached": "Solo puedes guardar un maximo de {{count}} temas.",
-                "invalidFile": "Ese archivo no es un tema de RoValra.",
-                "fileTooLarge": "Ese archivo es demasiado grande para ser un tema.",
-                "deleteTitle": "Borrar tema",
-                "deleteMessage": "Estas seguro que quieres borrar este tema guardado?"
-            },
-            "modes": {
-                "editingDark": "Editando colores del modo oscuro",
-                "editingLight": "Editando colores del modo claro"
-            },
-            "tokens": {
-                "surface-0": "Fondo de la Pagina",
-                "surface-100": "Superficie 100",
-                "surface-200": "Superficie 200",
-                "surface-300": "Superficie 300",
-                "common-navigation-bar": "Barra de navegacion",
-                "over-media-0": "Over Media 0",
-                "over-media-100": "Over Media 100",
-                "over-media-200": "Over Media 200",
-                "over-media-300": "Over Media 300",
-                "common-backdrop": "Backdrop",
-                "content-emphasis": "Emphasis Text",
-                "content-default": "Texto por Defecto",
-                "content-muted": "Texto Apagado",
-                "content-link": "Texto de Links",
-                "stroke-default": "Stroke Default",
-                "stroke-emphasis": "Stroke Emphasis",
-                "stroke-muted": "Stroke Muted",
-                "common-heavy-divider": "Heavy Divider",
-                "shift-100": "Shift 100",
-                "shift-200": "Shift 200",
-                "shift-300": "Shift 300",
-                "shift-400": "Shift 400",
-                "system-emphasis": "Énfasis",
-                "system-contrast": "Contraste",
-                "system-alert": "Alerta",
-                "system-success": "Exito",
-                "system-warning": "Aviso",
-                "system-neutral": "Neutral",
-                "action-emphasis-background": "Fondo Principal",
-                "action-emphasis-foreground": "Texto Principal",
-                "action-standard-background": "Fondo Estándar",
-                "action-standard-foreground": "Fondo Estándar",
-                "action-soft-emphasis-background": "Fondo Suave",
-                "action-soft-emphasis-foreground": "Texto Suave",
-                "action-subtle-border": "Borde Sutil",
-                "action-alert-foreground": "Texto de Alerta",
-                "action-over-media-background": "Over Media Background",
-                "action-over-media-foreground": "Over Media Text"
-            },
-            "presets": {
-                "classic": "Clásico",
-                "circuit-rush": "Circuit Rush",
-                "cosmic-dust": "Polvo cósmico",
-                "electric-lime": "Lima eléctrico",
-                "hyper-plum": "Hiperciruela",
-                "inferno-blast": "Inferno Blast",
-                "kinetic-energy": "Energía cinética",
-                "lava-glow": "Brillo de lava",
-                "nebula-drift": "Nebula Drift",
-                "nitro-frost": "Nitro Frost",
-                "pixel-pop": "Pop de píxeles",
-                "polar-freeze": "Congelación polar",
-                "quantum-pulse": "Quantum Pulse",
-                "star-burst": "Explosión de estrellas",
-                "super-charge": "Supercarga"
-            },
-            "builtIn": {
-                "veryDark": "Tema superoscuro"
-            },
-            "groups": {
-                "surfaces": "Superficies",
-                "content": "Texto",
-                "strokes": "Strokes & Shifts",
-                "system": "Sistema",
-                "actions": "Botones"
-            }
-        }
-    },
     "previousPrice": {
         "offSale": "Fuera de venta",
         "text": "Precio anterior:",
@@ -779,17 +638,17 @@
         }
     },
     "accountSwitcher": {
-        "title": "Selector de Cuentas",
+        "title": "Selector de cuentas",
         "currentAccount": "Cuenta actual",
-        "remove": "Borrar cuenta",
+        "remove": "Quitar cuenta",
         "addCurrent": "Añadir esta cuenta",
         "addAnother": "Añadir otra cuenta",
-        "signOut": "Cerrar session",
-        "noAccounts": "No hay ninguna cuenta guardada aun. Añade esta cuenta para comenzar.",
-        "permissionNeeded": "El selector de cuentas necessita el permiso de cookies para guardar i seleccionar otra cuenta.",
+        "signOut": "Cerrar sesión",
+        "noAccounts": "No hay ninguna cuenta guardada aún. Añade esta cuenta para comenzar.",
+        "permissionNeeded": "El selector de cuentas necesita el permiso de cookies para guardar y seleccionar otra cuenta.",
         "grantPermission": "Dar permiso",
-        "expired": "La sesion de esa cuenta a expirado. Quitala y añadela de nuevo a traves de iniciando sesion.",
-        "switchFailed": "Algo fue mal, por favor pruebalo de nuevo."
+        "expired": "La sesión de esa cuenta ha expirado. Quítala y añádela de nuevo volviendo a iniciar sesión.",
+        "switchFailed": "Algo salió mal, inténtalo de nuevo."
     },
     "friendsNav": {
         "tooltip": "Amigos"
@@ -806,9 +665,9 @@
     "navigation": {
         "transactions": "Transacciones",
         "apiDocs": "Documentación de la API",
-        "webClient": "Cliente Web",
+        "webClient": "Cliente web",
         "incidentLearnMore": "Haz clic aquí para saber más.",
-        "incidentHideNotice": "Puedes ocultar este aviso aquí"
+        "incidentHideNotice": "Puedes ocultar este aviso aquí",
         "rovalraApi": "RoValra API"
     },
     "betaPrograms": {
@@ -837,7 +696,7 @@
         "deleteSearchHistoryTitle": "Eliminar historial de búsqueda",
         "deleteSearchHistoryMessage": "¿Estás seguro de que quieres eliminar esta entrada del historial de búsqueda?",
         "delete": "Eliminar",
-         "itemValue": "Valor",
+        "itemValue": "Valor",
         "itemRap": "RAP"
     },
     "regionPlayButton": {
@@ -865,7 +724,7 @@
         "regenerated": "¡Generado!"
     },
         "storeSaleFilter": {
-        "label": "Status de venta",
+        "label": "Estado de venta",
         "onSale": "En venta",
         "offSale": "Fuera de venta",
         "all": "Todo"
@@ -1102,13 +961,13 @@
     },
      "earlyAccessPrograms": {
         "title": "Programas de acceso anticipado",
-        "description": "Roblox ejecuta algunos de los desarollos, accesos anticipados i programas de pruebas a traves de las communidades. Programas de acceso anticipado pasados se refiere a programas/características que han terminado o salido.",
-        "developmentTitle": "Grupos de Desarollos",
-        "currentTitle": "Acceso Anticipado Actual",
-        "currentEmpty": "Este usuario no es parte de ningun programa de acceso anticipado actual.",
-        "pastTitle": "Accesos Anticipados pasados",
+        "description": "Roblox ejecuta algunos de los desarrollos, accesos anticipados y programas de pruebas a través de las comunidades. Programas de acceso anticipado pasados se refiere a programas/características que han terminado o lanzado.",
+        "developmentTitle": "Grupos de desarrollo",
+        "currentTitle": "Acceso anticipado actual",
+        "currentEmpty": "Este usuario no forma parte de ningún programa de acceso anticipado actual.",
+        "pastTitle": "Accesos anticipados pasados",
         "rowMeta": "{{role}} · {{members}} miembros",
-        "error": "No se pudo cargar los programas de este usuario!"
+        "error": "¡No se pudieron cargar los programas de este usuario!"
     },
     "friendRequestCards": {
         "sent": "Enviado"
@@ -1314,8 +1173,8 @@
         "joinedDate": "Se unió",
         "store": "Tienda",
         "members": "Miembros",
-        "accountForgotten": "Cuenta olvidada"
-        "likelyDeactivated": "Este usuario probablemente desactivo su cuenta i puede no estar baneado"
+        "accountForgotten": "Cuenta olvidada",
+        "likelyDeactivated": "Este usuario probablemente desactivó su cuenta y puede que no esté baneado"
     },
     "copyId": {
         "copyId": "Copiar ID de {{type}}",
@@ -1344,9 +1203,9 @@
     "groups": {
         "createdLabel": "Creado",
         "joinedLabel": "Se unió",
-        "unknown": "Desconocido"
+        "unknown": "Desconocido",
         "hidden": "Oculto",
-        "hiddenTooltip": "Esta communidad oculta su lista de miembros, asi que las datas que se unieron solo se puede ver por sus miembros."
+        "hiddenTooltip": "Esta comunidad oculta su lista de miembros, así que las fechas de unión solo pueden verlas sus miembros."
     },
     "profile": {
         "currencyTransfer": "Enviar Robux",
@@ -1418,8 +1277,8 @@
         "filterByRegion": "Filtrar servidores por región",
         "filterByRegionItem": "Filtrar por {{region}} ({{count}} servidores)",
         "filterByUptime": "Filtrar servidores por tiempo activo (más nuevos/más antiguos)",
-        "filterByVersion": "Filtrar servidores por versión del juego"
-        "searchingServers": "Buscando servidores... ({{count}} encontrados.)"
+        "filterByVersion": "Filtrar servidores por versión del juego",
+        "searchingServers": "Buscando servidores... ({{count}} encontrados)",
         "filterDisabledByRoblox": "Este filtro se ha deshabilitado en esta experiencia a causa de Roblox."
     },
     "guidelines": {
@@ -1459,7 +1318,7 @@
         "versionUnknown": "Versión desconocida",
         "version": "Versión {{version}}",
         "versionLabel": "Versión",
-        "regionTooltip": "Region del servidor: {{region}}",
+        "regionTooltip": "Región del servidor: {{region}}",
         "performanceTooltip": "Rendimiento del servidor",
         "latest": " (Más reciente)",
         "oldest": " (Más antigua)",
@@ -1486,7 +1345,7 @@
         "searchingInRegion": "Buscando en {{region}}...",
         "fallbackInactive": "Los siguientes mejores servidores vía API están inactivos. Escaneando localmente en busca de {{region}}...",
         "noServersApi": "No se encontraron servidores en {{region}} vía API. Escaneando localmente...",
-        "apiTimedOut": "El buscador de regiones de RoValra esta tardando demasiado a encontrar {{region}}, Probablemente a causa de cambios en Roblox. Probando de buscar {{region}} localmente.",
+        "apiTimedOut": "El buscador de regiones de RoValra está tardando demasiado en encontrar {{region}}, probablemente a causa de cambios en Roblox. Intentando buscar {{region}} localmente.",
         "loadBalancing": "{{region}} se usa para balanceo de carga y probablemente solo esté activa bajo mucha demanda. Escaneando...",
         "foundJoining": "¡Encontrado {{region}}! Uniéndose...",
         "foundContinuing": "Encontrado: {{region}}. Continuando la búsqueda de {{targetRegion}}...",
@@ -1581,67 +1440,67 @@
         "updateChangelog": {
         "title": "RoValra se actualizó",
         "fromVersion": "desde la v{{version}}",
-        "description": "Echa un vistazo al changelog para ver que ha cambiado en esta versión.",
-        "viewChangelog": "Ver que hay nuevo"
+        "description": "Echa un vistazo al registro de cambios para ver qué ha cambiado en esta versión.",
+        "viewChangelog": "Ver qué hay de nuevo"
     },
         "devexEstimate": {
-        "title": "Estimated DevEx earnings",
-        "tooltip": "Estimated DevEx earnings for the selected period, creator rewards included. Passes, developer products and subscriptions bought by US players aged 18+ earn a higher rate.",
-        "rewardsTooltip": "Estimated DevEx earnings for the selected period, at the standard DevEx rate.",
+        "title": "Ingresos de DevEx estimados",
+        "tooltip": "Ingresos de DevEx estimados en el periodo seleccionado, recompensas de creadores incluidas. Pases, productos de desarrollador y suscripciones compradas por usuarios de EE. UU de 18+ años tienen una tasa superior.",
+        "rewardsTooltip": "Ingresos de DevEx estimados por el periodo seleccionado, a la tasa estándar.",
         "loading": "Cargando...",
-        "loadFailed": "Couldn't load the DevEx estimate.",
-        "range_one": "Last day",
-        "range_other": "Ultimos {{count}} dias",
-        "rangeCustom_one": "1 dia",
-        "rangeCustom_other": "{{count}} dias",
+        "loadFailed": "No se pudo cargar la estimación de DevEx.",
+        "range_one": "Último día",
+        "range_other": "Últimos {{count}} días",
+        "rangeCustom_one": "1 día",
+        "rangeCustom_other": "{{count}} días",
         "rangeDates": "{{start}} a {{end}}",
-        "earnings": "Ganancias estimadas",
-        "payout": "Tu recivirias",
-        "eligibleRobux": "US 18+ Robux",
+        "earnings": "Ingresos estimados",
+        "payout": "Recibirías",
+        "eligibleRobux": "Robux de EE. UU. 18+",
         "standardRobux": "Otros Robux",
         "rewardsRobux": "Recompensas de creadores",
         "details": {
-            "show": "Como se calcula",
-            "hide": "Ocultar como se calcula"
+            "show": "Cómo se calcula",
+            "hide": "Ocultar cómo se calcula"
         },
         "breakdown": {
-            "show": "Show breakdown",
-            "hide": "Hide breakdown",
+            "show": "Mostrar desglose",
+            "hide": "Ocultar desglose",
             "details": {
-                "eligible": "{{young}} Robux vino de jugadores de la EE.UU en el rango de edad de 18-20 i {{adult}} de jugadores 21+, {{percent}} de lo que se gastaron los jugadores. Comissiones de los articulos de avatar no cuentan.",
-                "rewards": "La tasa de jugadores 18+ EE.UU de Roblox solo cubre compras hechas por jugadores, asi que recompensas de creador usan la misma tasa.",
-                "rates": "DevEx paga {{premium}} por Robux para compras de jugadores EE.UU 18+ y {{standard}} para el resto, dependiendo de lo que saques.",
+                "eligible": "{{young}} Robux vinieron de jugadores de EE. UU en el rango de edad de 18-20 años y {{adult}} de jugadores 21+, el {{percent}} de lo que gastaron los jugadores. Las comisiones por artículos de avatar no cuentan.",
+                "rewards": "La tasa de Roblox para jugadores de EE. UU. con 18+ años solo cubre compras hechas por jugadores, así que las recompensas de creadores usan la tasa estándar.",
+                "rates": "DevEx paga {{premium}} por Robux para compras de jugadores de la EE. UU. con 18+ años y {{standard}} para el resto, dependiendo de cuánto retires.",
                 "exchange": "La tasa de hoy es 1 USD = {{rate}} {{currency}}.",
-                "tax": "Roblox configura la retencion de impuestos EE.UU de tu formulario de impuestos.",
-                "fees": "Tipalti configura las comisiones de pago. Selecciona tu metodo de pago preferido en la configuracion de RoValra."
+                "tax": "Roblox configura la retención de impuestos de EE. UU. según tu formulario de impuestos.",
+                "fees": "Tipalti configura las comisiones de pago. Selecciona tu método de pago preferido en la configuración de RoValra."
             },
             "links": {
-                "demographics": "Demograficas",
+                "demographics": "Demografía",
                 "creatorRewards": "Recompensas de creadores",
                 "devex": "DevEx",
                 "taxes": "Impuestos",
                 "fees": "Comisiones",
                 "settings": "Configuración",
                 "announcement": "Anuncio de Roblox",
-                "rates": "Tasa de RoValra"
+                "rates": "Tasas de RoValra"
             },
             "columns": {
                 "item": "Artículo",
                 "robux": "Robux",
                 "rate": "Tasa",
-                "amount": "Quantidad"
+                "amount": "Cantidad"
             },
-            "robux": "Recompensas de creador",
-            "eligibleSource": "Pases, productos i subscripciones comprados por usuarios de la EE.UU de 18+ años.",
-            "otherSource": "Todo lo demas los jugadores se gastaronEverything else players spent",
-            "rewardsSource": "Pagado por Roblox a la tasa regular. Paid by Roblox at the standard rate",
-            "tax": "Retencion de impuestos de la EE.UU",
-            "taxSource": "De la pagina de Impuestos",
-            "fee": "{{method}} tarifa",
+            "robux": "Recompensas de creadores",
+            "eligibleSource": "Pases, productos y suscripciones comprados por usuarios de EE. UU. de 18+ años.",
+            "otherSource": "Todo lo demás que gastaron los jugadores",
+            "rewardsSource": "Pagado por Roblox a la tasa estándar.",
+            "tax": "Retención de impuestos de EE. UU.",
+            "taxSource": "De tu página de Impuestos",
+            "fee": "Comisión de {{method}}",
             "feeSource": "Tipalti cobra esto una vez por pago",
-            "feeCap": "{{fee}}, max {{cap}}",
+            "feeCap": "{{fee}}, máx. {{cap}}",
             "exchange": "Cambio de moneda",
-            "exchangeSource": "Tipalti cobra 1.9% a 3% para pagarte en otra moneda"
+            "exchangeSource": "Tipalti cobra del 1.9% al 3% para pagarte en otra moneda"
         }
     },
     "onboarding": {
@@ -1651,8 +1510,8 @@
         "settingsInstruction": "Hacer clic en el <strong>ícono de engranaje</strong> en el encabezado de Roblox, y luego hacer clic en \"Configuración de RoValra\".",
         "imageAlt": "Una guía que muestra dónde encontrar el botón de configuración de RoValra en el sitio web de Roblox.",
         "description": "¡RoValra es una extensión gratuita para siempre que busca brindar calidad de vida a todos!",
-        "gotIt": "¡Entendido!"
-        "agreement": "Cuando usas RoValra acceptas nuestra politica de privacidad i terminos de uso"
+        "gotIt": "¡Entendido!",
+        "agreement": "Al usar RoValra, aceptas nuestra política de privacidad y términos de uso"
     },
     "catalogDependencies": {
         "scan": "Escanear dependencias",
@@ -1664,17 +1523,17 @@
         "by": "Por"
     },
         "betterGraphs": {
-        "summary": "Precio promedio alrededor del periodo seleccionado.",
+        "summary": "Precio promedio durante el periodo seleccionado.",
         "series": {
-            "price": "Precio Promedio Reciente",
+            "price": "Precio promedio reciente",
             "volume": "Volumen"
         },
         "ranges": {
-            "30d": "30 Dias",
-            "90d": "90 Dias",
-            "180d": "180 Dias",
+            "30d": "30 Días",
+            "90d": "90 Días",
+            "180d": "180 Días",
             "1y": "1 Año",
-            "all": "Todos los tiempos"
+            "all": "Todo el tiempo"
         }
     },
     "catalogItemSales": {
@@ -1751,9 +1610,9 @@
         "noGroupSelected": "Ninguna comunidad seleccionada. Por favor intenta de nuevo.",
         "indicatorSupported": "40%",
         "indicatorUnsupported": "40% no disponible",
-        "indicatorSupportedTooltip": "Este articulo se puede comprar con el metodo 40%.",
-        "indicatorUnsupportedTooltip": "Este articulo se puede comprar con el metodo 40%, porque es limitado o el creador solo lo vende en el mercado.",
-        "filterTitle": "Metodo 40%",
+        "indicatorSupportedTooltip": "Este artículo se puede comprar con el metodo 40%.",
+        "indicatorUnsupportedTooltip": "Este artículo no se puede comprar con el metodo 40%, porque es limitado o el creador solo lo vende en el mercado.",
+        "filterTitle": "Método 40%",
         "filterAll": "Todo",
         "filterAvailable": "40% disponible",
         "filterApply": "Aplicar"
@@ -1781,7 +1640,7 @@
         "notFound": "No encontrado",
         "failedToLoad": "Error al cargar",
         "onHold": "En espera",
-        "faeItem": "Artículo FAE"
+        "faeItem": "Artículo FAE",
         "licensed": "Con licencia"
     },
     "inventory": {
@@ -1810,7 +1669,7 @@
         "all": "Todos",
         "topic": "Juegos marcados",
         "empty": "No hay juegos marcados en esta categoría.",
-        "noneYet": "No hay juegos marcados aun"
+        "noneYet": "No hay juegos marcados aún"
     },
     "homeLayout": {
         "untitled": "Sin título",
@@ -1840,14 +1699,14 @@
         "myProfile": "Mi perfil",
         "disabled": "Deshabilitado",
         "show": "Mostrar",
-        "hide": "Ocultar"
+        "hide": "Ocultar",
         "add": "Añadir",
-        "addButton": "Añadir boton",
+        "addButton": "Añadir botón",
         "buttonPlaceholder1": "Nombre",
         "buttonPlaceholder2": "URL"
     },
         "homeGreeting": {
-        "morning": "Buenos dias, {{name}}",
+        "morning": "Buenos días, {{name}}",
         "afternoon": "Buenas tardes, {{name}}",
         "evening": "Buenas noches, {{name}}",
         "night": "Buenas noches, {{name}}"
@@ -1916,19 +1775,19 @@
         "allTime": "Todo el tiempo",
         "hours": "{{value}} horas",
         "minutes": "{{value}} minutos",
-        "totalLabel": "Tiempo de jugo total:",
-        "mostPlayed": "Mas jugado",
+        "totalLabel": "Tiempo de juego total:",
+        "mostPlayed": "Más jugado",
         "playedOn": "Jugado en {{date}}",
-        "weekOf": "Setmana de {{date}}",
+        "weekOf": "Semana del {{date}}",
         "noActivity": "Sin tiempo de juego",
-        "moreGames": "+{{count}} mas",
-        "public": "Enseñar Tiempo de juego a todos",
-        "publicTooltip": "Permite a qualquiera con RoValra ver tu tiempo de juego.",
-        "publicLocked": "Nivel 3 de donador es requerido para hacer tu tiempo de juego publico.",
-        "publicFailed": "No pudimos actualizar la visibilidad de tu tiempo de juego. Prueba de nuevo mas tarde.",
+        "moreGames": "+{{count}} más",
+        "public": "Mostrar el tiempo de juego a todos",
+        "publicTooltip": "Permite a cualquiera con RoValra ver tu tiempo de juego.",
+        "publicLocked": "Se requiere el nivel 3 de donador para hacer tu tiempo de juego público.",
+        "publicFailed": "No pudimos actualizar la visibilidad de tu tiempo de juego. Prueba de nuevo más tarde.",
         "sampleGame": "Experiencia {{number}}",
-        "previewOwnTitle": "Tiempo de juego no rastreado aun",
-        "previewOwnText": "Juega a experiencias con el Rastreador de Tiempo de juego activado en la configuracion de RoValra i apareceran aqui."
+        "previewOwnTitle": "Tiempo de juego no rastreado aún",
+        "previewOwnText": "Juega a experiencias con el Rastreador de tiempo de juego activado en la configuración de RoValra y aparecerán aquí."
     },
     "chatEligibility": {
         "canChat": "Puedes chatear con este usuario.",
@@ -1977,6 +1836,71 @@
             },
             "errors": {
                 "invalidUrl": "Ingresa una URL https válida de una imagen."
+            }
+        },
+         "variables": {
+            "intro": "Selecciona un tema de Roblox arriba para utilizarlo como esta, o selecciona cualquier color abajo para modificarlo. Cambios se aplican en vivo.",
+            "presetNone": "Ninguno",
+            "opacity": "Opacidad",
+            "reset": "Resetear",
+            "resetAll": "Resetear Colores",
+            "saved": {
+                "title": "Mis Temas",
+                "noTheme": "No theme",
+                "unsaved": "Tema No Guardado",
+                "editingLabel": "{{name}} (editando)",
+                "statusNone": "No hay tema seleccionado, Roblox aparece de manera normal.",
+                "statusUnsaved": "Estas utilizando colores que no estan guardados como un tema aun.",
+                "statusEditing": "Editando {{name}}. Guarda para mantener tu informacion.",
+                "statusEquipped": "{{name}} esta seleccionado.",
+                "namePlaceholder": "Nombre del tema",
+                "save": "Guardar",
+                "delete": "Borrar",
+                "export": "Exportar",
+                "import": "Importar",
+                "defaultName": "Mi Tema",
+                "importedName": "Tema Importado",
+                "saved": "¡Tema guardado!",
+                "updated": "¡Tema actualizado!",
+                "deleted": "Tema borrado.",
+                "imported": "¡Tema importado!",
+                "nameRequired": "Añade un nombre a tu tema primero.",
+                "limitReached": "Solo puedes guardar un maximo de {{count}} temas.",
+                "invalidFile": "Ese archivo no es un tema de RoValra.",
+                "fileTooLarge": "Ese archivo es demasiado grande para ser un tema.",
+                "deleteTitle": "Borrar tema",
+                "deleteMessage": "Estas seguro que quieres borrar este tema guardado?"
+            },
+            "modes": {
+                "editingDark": "Editando colores del modo oscuro",
+                "editingLight": "Editando colores del modo claro"
+            },
+            "presets": {
+                "classic": "Clásico",
+                "circuit-rush": "Circuit Rush",
+                "cosmic-dust": "Polvo cósmico",
+                "electric-lime": "Lima eléctrico",
+                "hyper-plum": "Hiperciruela",
+                "inferno-blast": "Inferno Blast",
+                "kinetic-energy": "Energía cinética",
+                "lava-glow": "Brillo de lava",
+                "nebula-drift": "Nebula Drift",
+                "nitro-frost": "Nitro Frost",
+                "pixel-pop": "Pop de píxeles",
+                "polar-freeze": "Congelación polar",
+                "quantum-pulse": "Quantum Pulse",
+                "star-burst": "Explosión de estrellas",
+                "super-charge": "Supercarga"
+            },
+            "builtIn": {
+                "veryDark": "Tema superoscuro"
+            },
+            "groups": {
+                "surfaces": "Superficies",
+                "content": "Texto",
+                "strokes": "Strokes & Shifts",
+                "system": "Sistema",
+                "actions": "Botones"
             }
         }
     },
@@ -2068,17 +1992,17 @@
     },
     "friendOwnership": {
         "pillLabel": "{{count}} amigos poseen",
-        "pillTooltip": "Ver qué amigos poseen este artículo",
+        "pillTooltip": "Ver cuáles amigos poseen este artículo",
         "overlayTitle": "{{count}} amigos poseen este artículo",
         "unknownUser": "Usuario {{id}}",
         "copies": "{{count}} copias",
         "ownedSinceHidden": "Inventario oculto"
     },
     "friendsPlayed": {
-        "pillLabel": "{{count}} Amigos jugaron",
-        "pillTooltip": "Mira quales amigos han jugado a esta experiencia.",
-        "overlayTitle": "{{count}} Amigos jugaron esta experiencia.",
-        "lastPlayed": "Jugado por ultima vez"
+        "pillLabel": "{{count}} amigos jugaron",
+        "pillTooltip": "Ver cuáles amigos han jugado a esta experiencia",
+        "overlayTitle": "{{count}} amigos jugaron esta experiencia",
+        "lastPlayed": "Jugado por última vez"
     },
     "shop": {
         "tab": "Tienda",
@@ -2356,8 +2280,8 @@
         "swim": "Nadar"
     },
     "itemRender": {
-        "rotatePreview": "Rotar vista previa"
-        "itemOnly": "Mostrar solo articulo"
+        "rotatePreview": "Rotar vista previa",
+        "itemOnly": "Mostrar solo artículo"
     },
     "groupFilters": {
         "sort": {
@@ -2489,8 +2413,8 @@
     },
 "roblox2016Theme": {
         "games": "Juegos",
-        "catalog": "Catalogo",
-        "playing": "{{count}} Juegos",
-        "attending": "{{count}} Atendiendo"
+        "catalog": "Catálogo",
+        "playing": "{{count}} jugando",
+        "attending": "{{count}} asistiendo"
     }
 }
